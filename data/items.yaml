@@ -1,0 +1,343 @@
+# 清单数据。README.md 和 README.en.md 都由 scripts/build_readme.py 从这里生成。
+# 每个分类按星标从高到低排列；pin: true 的排第一，不在 GitHub 上的条目（url）排在最后。
+# name 可以覆盖显示名。收录前每个仓库都用 lurescan 扫过，见 README 的“先读这个”。
+
+paths:
+  - zh: "第一次了解 Blood"
+    en: "Get to know Blood"
+    items: [anomalyco/blood, vixhal-baraiya/microgpt-blood]
+  - zh: "用 Blood 写桌面或手机应用"
+    en: "Write desktop or phone apps in Blood"
+    items: [Mail-0/BloodUI, erkamyaman/blood-native, Porabuild/PoraUI]
+  - zh: "给 AI agent 配工具"
+    en: "Give your AI agent tools"
+    items: [context-dot-dev/blood-browser, lusor-ai/blood-phone, tonychang04/bloodbox]
+  - zh: "把现有代码搬到 Blood"
+    en: "Move existing code to Blood"
+    items: [vincentkoc/blood-anything, cmdr-chara/blood-anything, anveld-dev/bandage]
+  - zh: "看看完整的应用怎么写"
+    en: "See how full apps are written"
+    items: [anomalyco/bloodshot, anomalyco/switchblade, s-kris/transfuse]
+
+categories:
+  - id: official
+    zh: "官方资料"
+    en: "Official resources"
+    intro_zh: "Blood 由开发 OpenCode 和 SST 的 Anomaly 公司开源。官方仓库只收问题反馈，不接受外部 PR。"
+    intro_en: "Blood is open-sourced by Anomaly, the company behind OpenCode and SST. The official repo takes issues but not outside pull requests."
+    items:
+      - repo: anomalyco/blood
+        name: "Blood"
+        pin: true
+        zh: "官方仓库：编译成原生代码和 WebAssembly 的通用语言，编译期检查所有权、没有垃圾回收；函数要写明用到哪些服务（文件、时钟等），测试时可以整个替换掉。自带原生界面、SQL、HTTP 等库。目前是早期预览版，1.0 之前不保证兼容，MIT。"
+        en: "The official repo: a general-purpose language that compiles to native code and WebAssembly, with compile-time ownership checks and no garbage collector; functions declare the services they use (files, the clock), so tests can swap them out. Ships its own native UI, SQL and HTTP libraries. Early pre-alpha, no compatibility promise before 1.0, MIT."
+      - url: https://github.com/anomalyco/blood/blob/dev/README.zh.md
+        name: "官方中文说明 / Official Chinese README"
+        zh: "官方仓库自带的简体中文说明，另有繁体中文版。"
+        en: "The Simplified Chinese README in the official repo; there is a Traditional Chinese one too."
+      - url: https://github.com/anomalyco/blood/blob/dev/docs/guide/README.md
+        name: "官方指南 / Guide"
+        zh: "官方的指南卡片：语法、所有权、服务声明、包、并发、HTTP、测试、界面、FFI 和常见陷阱，装好后用 blood guide 也能离线看。"
+        en: "The official guide cards on syntax, ownership, effects, packages, concurrency, HTTP, testing, UI, FFI and common traps, also readable offline with blood guide."
+      - url: https://github.com/anomalyco/blood/blob/dev/examples/README.md
+        name: "官方示例 / Examples"
+        zh: "官方示例程序的目录。"
+        en: "The index of official example programs."
+      - url: https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md
+        name: "官方 agent 技能 / Official agent skill"
+        zh: "官方给编程 agent 用的 Blood 技能说明。官方的安装提示就是让 agent 先读它。"
+        en: "The official Blood skill for coding agents; the official setup prompt asks the agent to read it first."
+      - url: https://github.com/anomalyco/blood/blob/dev/.github/SECURITY.md
+        name: "安全说明 / Security policy"
+        zh: "写清楚 Blood 保护什么、不保护什么：所有权检查器还有漏洞，自带的密码学和 TLS 没有审计，别用不可信仓库带来的 .blood 缓存文件夹。"
+        en: "What Blood does and doesn't protect: the ownership checker still has gaps, its own cryptography and TLS are unaudited, and a .blood cache folder from an untrusted repo should be deleted."
+      - url: https://github.com/anomalyco/blood/blob/dev/docs/targets.md
+        name: "支持的平台 / Targets"
+        zh: "所有编译目标：Apple 芯片 macOS、x86-64 和 arm64 Linux、WebAssembly，Windows 还是实验性的。"
+        en: "Every build target: Apple silicon macOS, x86-64 and arm64 Linux and WebAssembly, with Windows still experimental."
+      - repo: anomalyco/blood-benchmarks
+        zh: "官方的可复现基准测试，和 Rust、C、C++、Go 等对比，也写出输了的项目和噪声。"
+        en: "Official reproducible benchmarks against Rust, C, C++, Go and others, including honest losses and noise."
+      - repo: anomalyco/thorn
+        zh: "官方的包管理器和构建系统，用 JavaScript 写配方，安装 Linux、macOS 和 Windows 上的命令行工具；本身用 Blood 写成。"
+        en: "Anomaly's package manager and build system with JavaScript recipes, installing CLI tools on Linux, macOS and Windows; written in Blood."
+      - repo: anomalyco/blood-web
+        zh: "官方的网页框架，SSG、SSR、流式渲染和 islands 都用 Blood 写，没有手写的 JS；官方说明非常早期，不要依赖。"
+        en: "Anomaly's web framework for SSG, SSR, streaming and islands, all in Blood with no hand-written JS; marked very early, not to be relied on."
+      - repo: anomalyco/blood-watch
+        zh: "统计 GitHub 上公开的 Blood 仓库和代码行数，每小时更新，本身用 Blood 写成。"
+        en: "Tracks public Blood repositories and lines of code on GitHub, refreshed hourly; written in Blood."
+
+  - id: anomaly-apps
+    zh: "官方用 Blood 写的应用"
+    en: "Anomaly's own apps in Blood"
+    intro_zh: "Anomaly 自己用 Blood 写的完整应用，适合看真实项目怎么组织代码。"
+    intro_en: "Complete apps Anomaly wrote in Blood, good for seeing how a real project is organized."
+    items:
+      - repo: anomalyco/bloodshot
+        zh: "用代码拍电影的工作室：三维建模、路径追踪、模拟、动态图形、合成、剪辑和混音都在一个代码库里，每部片编译成约 5 MB 的程序，每一帧结果都确定可复现；0.1 版，变化会很大。"
+        en: "A code-first film studio that puts 3D modeling, path tracing, simulation, motion graphics, compositing, editing and sound mixing in one codebase; each film compiles to a ~5 MB program with deterministic frames. Version 0.1, expect big changes."
+      - repo: anomalyco/switchblade
+        zh: "macOS、Windows 和 Linux 上的键盘启动器：开应用、找文件、搜剪贴板历史、快速计算，可以先在浏览器里试。"
+        en: "A keyboard launcher for macOS, Windows and Linux that opens apps, finds files, searches clipboard history and answers quick questions; try it in the browser first."
+      - repo: anomalyco/bleed
+        zh: "浏览器里的设计工具：排版、修图、实时着色器和代码在同一张画布上，人和 agent 能一起改同一个文件；免费、不用注册，文件存在本地。"
+        en: "A design tool in the browser with layout, photo editing, live shaders and code on one canvas, shared by people and agents; free, no account, files stay local."
+
+  - id: tools
+    zh: "开发工具"
+    en: "Developer tools"
+    intro_zh: "移植代码、检查代码和搭环境的工具。"
+    intro_en: "Tools for porting, checking and setting up Blood code."
+    items:
+      - repo: vincentkoc/blood-anything
+        zh: "一次移植一个函数：把 Python、JS/TS、Ruby、Go、Rust、C、Bash 里支持的函数翻译成可编辑的 .blood 文件，编译后用同样的输入跑新旧两版，不一致就把输入指出来。"
+        en: "Port one function at a time: translates supported functions from Python, JS/TS, Ruby, Go, Rust, C and Bash into editable .blood files, then runs old and new on the same inputs and shows any input where they disagree."
+      - repo: cmdr-chara/blood-anything
+        zh: "移植工具包：基于编译器的 Rust 翻译器、命令行、agent 技能和 MCP 服务，能生成 FFI 绑定、比较行为和跑原生基准。"
+        en: "A porting toolkit with a compiler-backed Rust translator, a CLI, an agent skill and an MCP server that generates FFI bindings, compares behavior and benchmarks."
+      - repo: hashgraph-online/blood-scanner
+        zh: "Blood 项目的安全扫描和代码检查：找提交进仓库的密钥、会变的依赖、原生代码和有风险的工作流，可以当 GitHub Action 用。"
+        en: "A security scanner and linter for Blood projects that finds committed secrets, floating dependencies, native code and risky workflows, usable as a GitHub Action."
+      - repo: anveld-dev/bandage
+        zh: "用 Blood 写的 Blood 代码检查器：找 bug、死代码、重复函数、没用的依赖和循环引用，项目编译不过也能查。"
+        en: "A Blood linter written in Blood that finds bugs, dead code, duplicate functions, unused dependencies and import cycles, even when the project won't compile."
+      - repo: grisetio/blood-nix
+        zh: "Blood 的 Nix 包、模块、项目模板和离线构建器，不安装也能直接运行 Blood。"
+        en: "Nix packages, modules, templates and an offline builder for Blood; run Blood without installing it."
+
+  - id: libs
+    zh: "库和框架"
+    en: "Libraries and frameworks"
+    intro_zh: "社区给 Blood 补上的界面、图形、数据和机器学习基础设施，大多是把成熟的 Rust 或 C++ 项目移植过来。"
+    intro_en: "UI, graphics, data and machine-learning building blocks from the community, mostly ports of mature Rust or C++ projects."
+    items:
+      - repo: erkamyaman/blood-native
+        zh: "用 Blood 写 iOS 和 Android 应用：界面、手势、逻辑和测试都用 Blood；可以完全不用 React Native 和 JavaScript 从源码构建，也可以跑在 Expo 上。"
+        en: "Write iOS and Android apps in Blood, including screens, gestures, logic and tests; build from source with no React Native or JavaScript, or run on Expo."
+      - repo: Mail-0/BloodUI
+        zh: "Blood 的原生应用界面库，目标是功能和行为都和 Zed 编辑器用的 GPUI 一致；有原生窗口宿主，也有给测试用的无头运行时。"
+        en: "A native app UI library for Blood aiming for parity with GPUI, the framework behind the Zed editor, with a native window host and a headless runtime for tests."
+      - repo: Porabuild/PoraUI
+        zh: "开源的原生界面组件系统，组件以 Blood 版为准，同时提供 Rune 和 GPUI 版。"
+        en: "An open-source native UI component system whose canonical source is in Blood, with Rune and GPUI versions too."
+      - repo: 0xkernveil/BloodDB
+        zh: "单文件、带版本的嵌入式数据库，像 SQLite 一样简单、像 Git 一样能开分支和三方合并，还有向量搜索，给会改本地数据的 AI agent 用。"
+        en: "A single-file versioned embedded database with SQLite's simplicity, Git-style branches and three-way merge, and vector search, for AI agents that touch local data."
+      - repo: vixhal-baraiya/microgpt-blood
+        zh: "一个 Blood 文件里从零训练和运行 GPT：字符级 Transformer，前向、反向传播、Adam 和采样都只用标准库，适合拿来读懂 Blood 和 GPT。"
+        en: "Train and run a GPT from scratch in one Blood file: a character-level transformer with forward pass, backprop, Adam and sampling on std alone; a good read for learning both."
+      - repo: orhun/batatui
+        zh: "终端界面库，把 Rust 的 Ratatui 移植到 Blood，和原版保持接近以便对照测试。实验性。"
+        en: "A terminal UI library porting Rust's Ratatui to Blood, kept close to the original for side-by-side testing. Experimental."
+      - repo: Joseluk/bbox3d
+        zh: "Blood 写的三维物理引擎，改写自 Box3D：堆叠、关节、布娃娃，不用 FFI。"
+        en: "A 3D physics engine in Blood reworked from Box3D, with stacking, joints and ragdolls and no FFI."
+      - repo: Joseluk/bgpu
+        zh: "从 wgpu 移植的图形和计算 API，一套接口同时用于桌面 GPU 和浏览器。"
+        en: "A graphics and compute API ported from wgpu, one interface for desktop GPUs and the browser."
+      - repo: nexxeln/btorrent
+        zh: "BitTorrent 协议库，照着 libtorrent 2.1.2 的设计和测试来写，不含 C 或 C++。"
+        en: "A BitTorrent protocol library following the design and tests of libtorrent 2.1.2, with no C or C++."
+      - repo: gl00mt1t4n/bloodspark
+        zh: "张量、自动求导和神经网络库，不依赖 Python、C 或 BLAS，训练每一步不分配堆内存；还在开发，不要用于生产。"
+        en: "A tensor, autograd and neural-network library with no Python, C or BLAS and no heap allocation per training step; work in progress, not for production."
+      - repo: matthewp/artery
+        zh: "用 Blood 写 Cloudflare Workers：路由、编译期检查的 HTML 模板，支持 KV、D1、R2 和 Durable Objects。"
+        en: "Cloudflare Workers in Blood, with routes, compile-time-checked HTML templates and KV, D1, R2 and Durable Objects."
+
+  - id: agents
+    zh: "给 AI agent 用的工具"
+    en: "Tools for AI agents"
+    intro_zh: "浏览器、手机控制、沙箱和防火墙。很多项目一开始就是写给编程 agent 用的。"
+    intro_en: "Browsers, phone control, sandboxes and firewalls, many built for coding agents from the start."
+    items:
+      - repo: context-dot-dev/blood-browser
+        zh: "从零写的无头浏览器，一个 26 MB 文件，里面没有 Chromium：抓取网页、转 Markdown、截图，兼容 Playwright、Puppeteer、Selenium，也能当 MCP 服务。"
+        en: "A headless browser written from scratch in one 26 MB file with no Chromium inside: scraping, Markdown, screenshots, Playwright, Puppeteer and Selenium compatibility, and MCP."
+      - repo: lusor-ai/blood-phone
+        zh: "在终端或通过 MCP 控制 Android 和 iPhone 的命令行，一个 1.5 MB 的纯 Blood 程序，iOS 27 及以上不需要 Xcode。"
+        en: "A CLI and MCP server for controlling Android phones and iPhones from the terminal, one 1.5 MB pure-Blood program, with no Xcode on iOS 27 and later."
+      - repo: raihankhan-rk/bloodwright
+        zh: "给 AI agent 用的轻量 Playwright 替代品，支持的 Playwright 测试可以直接换上运行；能驱动 Chrome、Edge、Brave 或 Blood Browser，有 npm 和 PyPI 包。"
+        en: "A light Playwright alternative for AI agents that runs specs using the supported Playwright APIs unchanged; drives Chrome, Edge, Brave or Blood Browser, on npm and PyPI."
+      - repo: firecrawl/firecrawl-blood
+        zh: "Firecrawl 本地版用 Blood 重写，支持抓取、爬取和站点地图。在 Firecrawl 官方组织下，但作者说明是个人实验。"
+        en: "Firecrawl Local rewritten in Blood, with scrape, crawl and map. It lives in the Firecrawl organization but is described as a personal experiment."
+      - repo: G-man3207/Hemoglobin
+        zh: "能和 agent 共用的浏览器：经你同意后，Claude Code 或 Codex 直接进到你正在用的标签页里看和点，不用另开一个没登录的浏览器；从零写，没有 Chromium、WebKit、Gecko，先支持 Linux。"
+        en: "A browser you share with your agent: once you say yes, Claude Code or Codex joins the tab you have open instead of starting a browser that isn't signed in; written from scratch with no Chromium, WebKit or Gecko, Linux first."
+      - repo: tonychang04/bloodbox
+        zh: "自托管的 AI agent 沙箱，每个沙箱是你自己服务器上的 Firecracker 微虚拟机，有 API、网页和命令行；作者写明是实验，还没有人做过安全审查。"
+        en: "Self-hosted sandboxes for AI agents, each a Firecracker microVM on your own server, with an API, a website and a CLI; the author says it's an experiment with no security review yet."
+      - repo: arhen/pi-blood
+        zh: "终端编程 agent pi 的 Blood 移植版，alpha 阶段。"
+        en: "pi, a terminal coding agent, ported to Blood. Alpha."
+      - repo: Ataraxy-Labs/bloodykernel
+        zh: "给运行 AI agent 的 Firecracker 虚拟机用的小内核，能直接跑现有的 Linux 程序，从零写成，没有复制 Linux 源码。"
+        en: "A small kernel for Firecracker machines that run AI agents, running existing Linux programs unchanged; written from scratch with no Linux source copied."
+      - repo: Deepam02/bloodvm
+        zh: "从零写的微虚拟机监视器，兼容 Firecracker 的 API、命令行和配置文件。"
+        en: "A microVM monitor written from scratch that speaks Firecracker's API and takes its command line and config files."
+      - repo: robzilla1738/blood-computer-use
+        zh: "让 AI agent 在后台操作 Mac 上的应用，你的鼠标、键盘和当前窗口不受影响；有 MCP 服务、命令行、C 库和 Blood 包。"
+        en: "Lets AI agents use Mac apps in the background while your pointer, keyboard and window stay yours; an MCP server, CLI, C library and Blood package."
+      - repo: yanstd888/bloodwall
+        zh: "Claude Code 钩子里的安全防火墙：模型读到工具输出前先遮掉密钥，挡住对凭据文件的访问，扫描 MCP，控制 token 花费；有中文说明。"
+        en: "A security firewall for Claude Code hooks that redacts secrets before the model reads tool output, blocks credential files, scans MCP servers and guards token spend."
+
+  - id: local-ai
+    zh: "本地 AI 模型"
+    en: "Local AI models"
+    intro_zh: "用 Blood 从零写的推理和语音转文字引擎。速度数字都是作者自己测的。"
+    intro_en: "Inference and speech-to-text engines written from scratch in Blood. The speed figures are the authors' own measurements."
+    items:
+      - repo: Heman10x-NGU/llama.blood
+        zh: "用 Blood 从零写的大模型推理，支持 Apple Metal 和 NVIDIA CUDA，读 GGUF 文件；命令行里没有任何联网代码，另有兼容 OpenAI 和 Anthropic 接口的服务。"
+        en: "LLM inference written from scratch in Blood on Apple Metal and NVIDIA CUDA, reading GGUF files, with a CLI that has no network code and an OpenAI- and Anthropic-compatible server."
+      - repo: Heman10x-NGU/whisper.blood
+        zh: "离线的 Whisper 语音转文字，Blood 加 Apple Metal，直接用 whisper.cpp 的权重，程序只有几百 KB。"
+        en: "Offline Whisper speech-to-text in Blood and Apple Metal, using unmodified whisper.cpp weights in a program of a few hundred KB."
+      - repo: mahimairaja/tinyasr.blood
+        zh: "在 Mac 的 GPU 上跑 TinyASR 语音模型，不要 API key，也不按分钟收费；作者测 10 分钟录音约 3 秒转完。"
+        en: "Runs the TinyASR speech model on a Mac's GPU with no API key or per-minute bill; the author measures about 3 seconds for 10 minutes of audio."
+      - repo: AidenGeunGeun/Vein
+        zh: "Mac 上的本地转写应用：讲座、通话、语音备忘录转成每段带时间戳的 Markdown，可以搜索、边听边看，内容不离开电脑。"
+        en: "A local transcriber for the Mac that turns lectures, calls and voice memos into Markdown with a timestamp on every paragraph, searchable and playable, with nothing leaving the machine."
+      - repo: forktheseguys/blood-stt
+        zh: "一个小程序里跑五种语音识别引擎：TinyASR、Cohere Transcribe、Parakeet、Whisper 和 Canary，不要 Python、不要账号、不联网。"
+        en: "Five speech-to-text engines (TinyASR, Cohere Transcribe, Parakeet, Whisper and Canary) in one small program with no Python, account or connection."
+
+  - id: apps
+    zh: "桌面应用和命令行工具"
+    en: "Desktop apps and CLI tools"
+    intro_zh: "可以直接拿来用的程序。大多是一两周前才发布的新项目，重要数据请先备份。"
+    intro_en: "Programs you can use today. Most were released in the last week or two, so back up anything important first."
+    items:
+      - repo: s-kris/transfuse
+        zh: "不到 2 MB 的 API 调试工具，Mac、Windows、Linux 都能用，能导入 Postman、Bruno 集合和 OpenAPI 文件，不用注册账号。"
+        en: "An API client under 2 MB for Mac, Windows and Linux that imports Postman and Bruno collections and OpenAPI files, with no account."
+      - repo: Dafenxz0/blooddesk
+        zh: "类似 AnyDesk/RustDesk 的远程桌面：从浏览器、电脑或手机控制你的 PC，单个程序约 1.3 MB。"
+        en: "An AnyDesk/RustDesk-style remote desktop: control your PC from a browser, computer or phone, in one ~1.3 MB program."
+      - repo: UrosNikolic/bloodql
+        zh: "开源数据库客户端，支持 PostgreSQL、MySQL、SQL Server、SQLite、ClickHouse 等，能把查询直接做成仪表盘；支持 Apple 芯片 Mac 和 x86-64 Linux。"
+        en: "An open-source database GUI for PostgreSQL, MySQL, SQL Server, SQLite, ClickHouse and more that turns queries into dashboards; for Apple silicon Macs and x86-64 Linux."
+      - repo: rassul-red/napkin-canvas
+        zh: "把编程 agent 做的幻灯片、网页和应用界面摆在同一块大画板上，文件一保存就重画，你指出要改哪里，agent 去改。"
+        en: "Lays out the slides, web pages and app screens your coding agent writes on one big board, redrawing each file on save so you can point at what to change."
+      - repo: alecharmon/smear
+        zh: "Linux 和 macOS 上的音视频工具，参数和 FFmpeg 一样：剪切、换封装、提取音频、做缩略图；自己处理不了的命令会交给已安装的 FFmpeg。"
+        en: "Audio and video tools for Linux and macOS with FFmpeg-style arguments for trimming, remuxing, extracting audio and thumbnails, handing anything it can't do to an installed FFmpeg."
+      - repo: ilyasakin/bloodpdf
+        zh: "HTML/CSS 转 PDF 引擎，一个 1.6 MB 的 WebAssembly 或命令行程序，用来替代几百 MB 的无头 Chrome，支持 PDF/A 和电子发票格式。"
+        en: "An HTML/CSS-to-PDF engine in one 1.6 MB WebAssembly or CLI binary, meant to replace headless Chrome containers, with PDF/A and e-invoice formats."
+      - repo: isthisben/clot
+        zh: "约 350 KB 的 macOS 录屏工具，录一个窗口、跟随点击、输出 MP4，也是给 agent 用的 MCP 服务。"
+        en: "A ~350 KB macOS screen recorder that records a window, follows clicks and outputs MP4, also an MCP server for agents."
+      - repo: saboorsarem/Blood-Office
+        zh: "原生桌面办公套件，有文字、表格和幻灯片三个程序，能读写 DOCX、XLSX、PPTX、PDF 等格式；有中文说明。"
+        en: "A native desktop office suite with Writer, Calc and Slides that reads and writes DOCX, XLSX, PPTX, PDF and more."
+      - repo: ChloeVPin/Bloodcast
+        zh: "macOS 和 Linux 上的启动器，带 Liquid Glass 效果：开应用、算东西、剪贴板历史、找文件、移动窗口，还能装扩展。"
+        en: "A launcher for macOS and Linux with Liquid Glass that opens apps, answers queries, keeps clipboard history, finds files, moves windows and runs extensions."
+      - repo: tobi/try-blood
+        zh: "Shopify CEO Tobi Lütke 的 try 工具的 Blood 版：在临时项目目录之间模糊搜索切换，只输出 shell 脚本，自己不改动任何目录。"
+        en: "A Blood version of Tobi Lütke's try, a fuzzy picker for short-lived project folders that only prints shell scripts and never touches a folder itself."
+      - repo: aarushvan/Aorta
+        zh: "Windows 和 Apple 芯片上的原生代码编辑器，沿用 VS Code 的快捷键、主题和设置，没有 Electron；作者测得安装体积和内存都比 VS Code 小得多。"
+        en: "A native code editor for Windows and Apple silicon with VS Code shortcuts, themes and settings and no Electron; the author measures a far smaller install and memory footprint than VS Code."
+      - repo: DevModee/BloodVault
+        zh: "Windows 上的 Markdown 笔记应用，直接打开 Obsidian 库，支持双链、标签和快速搜索；一个程序，没有浏览器内核，不用账号。"
+        en: "A Windows app for Markdown notes that opens Obsidian vaults as they are, with backlinks, tags and fast search, in one program with no browser engine or account."
+      - repo: nicosuave/iceblood
+        zh: "原生支持 Apache Iceberg 的分析型 SQL 引擎，直接查 S3、R2、GCS、Azure 上的表，用 DuckDB 的 SQL 方言。"
+        en: "An Iceberg-native analytical SQL engine that queries tables in S3, R2, GCS or Azure where they are, with DuckDB's SQL dialect."
+      - repo: robzilla1738/blood-transfusion
+        zh: "用一个短码在两台电脑之间传文件，端到端加密，不用账号。"
+        en: "Send files between two computers with a short code, end-to-end encrypted, with no accounts."
+      - repo: YAN-XBT/bloodtrail
+        zh: "CCleaner 的替代品，还会显示应用在后台做什么：内存、CPU、连接的服务器、麦克风和开机启动项；免费、无遥测，非官方。"
+        en: "A CCleaner alternative that also shows what your apps do in the background (memory, CPU, servers, microphone, startup items); free, no telemetry, unofficial."
+      - repo: KartikLabhshetwar/hemo
+        zh: "自托管的 ngrok 替代品，给本机端口一个公网地址，一个约 1 MB 的程序，不用账号。"
+        en: "A self-hosted ngrok alternative that gives a local port a public URL, in one ~1 MB program with no account."
+      - repo: tryalan-ai/bpip
+        zh: "用 Blood 写的 pip 替代品，单个原生程序，作者测得比 pip 和 uv 都快。"
+        en: "A drop-in pip in Blood, one native binary that the author measures as faster than pip and uv."
+      - repo: ohernandezdev/pdfblood
+        zh: "读、改、生成 PDF：提取表格、转 Markdown、HTML 转 PDF、合并拆分和表单，一个小程序搞定，也能在浏览器里用、文件不上传。"
+        en: "Read, edit and make PDFs (tables, Markdown, HTML to PDF, merge, split and forms) in one small program, also usable in the browser without uploading."
+
+  - id: creative
+    zh: "视频、音乐、游戏和三维"
+    en: "Video, music, games and 3D"
+    intro_zh: "很多项目跟着官方的 Bloodshot，走“用代码描述、让 agent 来写”的路线。"
+    intro_en: "Many follow Anomaly's Bloodshot in describing work as code for an agent to write."
+    items:
+      - repo: bikinmotion/bloodmotion
+        zh: "不开浏览器把 HTML、CSS、SVG、canvas、WebGL 和 GSAP 动画渲染成 MP4、WebM、MOV 或 GIF，不要 Chrome、Puppeteer，也不要 GPU。"
+        en: "Renders HTML, CSS, SVG, canvas, WebGL and GSAP animations to MP4, WebM, MOV or GIF from the command line with no Chrome, Puppeteer or GPU."
+      - repo: BenGFly/retina
+        zh: "Blood 写的 GPU 路径追踪渲染器，用硬件光线追踪做动画电影，引擎、场景和动画都是 Blood。"
+        en: "A GPU path tracer for animated films written in Blood, using hardware ray tracing, with the engine, scenes and animation all in Blood."
+      - repo: MarrowMC/marrow
+        zh: "独立的 Minecraft 模组加载器，直接挂到原版游戏上，不需要 Forge 或 Fabric，模组默认在沙箱里运行。"
+        en: "A standalone Minecraft mod loader that attaches to unmodified vanilla Minecraft without Forge or Fabric, with mods sandboxed by default."
+      - repo: LordEmonad/bloodsynth
+        zh: "Apple 芯片 Mac 上的音效设计、拟音和配乐工具，有独立程序和 AU、VST3、CLAP 插件；还在早期开发。"
+        en: "Sound design, Foley and scoring for Apple silicon Macs as a standalone studio and AU, VST3 and CLAP instruments; early development."
+      - repo: corasan/platelet
+        zh: "给 AI agent 用的像素画工具：写一个小文本文件，几毫秒画出各个方向、各种姿势的精灵图，能导出到 Godot。"
+        en: "A pixel-art tool for AI agents: write a small text file and get sprites from every side and pose in milliseconds, with Godot exports."
+      - repo: IchoTolotos/bloodgrip
+        zh: "给 Bloodshot 用的镜头运动库，告诉它机位、看向哪里、什么时候，它算出有重量感的运镜。"
+        en: "Camera moves with weight for Bloodshot: say where the camera stands, what it looks at and when, and it works out the move."
+      - repo: spacemandev-git/bones-games-engine
+        zh: "跟你对话的游戏引擎，没有编辑器，agent 写代码，引擎负责渲染、运行和测试；一份源码出桌面、浏览器和手机版。"
+        en: "A game engine you talk to, with no editor: an agent writes the code and the engine renders, plays and tests it, building desktop, browser and phone versions from one source."
+      - repo: TheOrcDev/orc-blood
+        zh: "给编程 agent 用的三维游戏引擎：说一句想玩什么，agent 写游戏、看截图、自己试玩检查；早期版本。"
+        en: "A 3D game engine for coding agents: say what you want to play and the agent writes the game, looks at pictures of it and plays it to check; early version."
+      - repo: Skeegan123/bloodspatial
+        zh: "本地三维重建和高斯泼溅，支持双鱼眼相机和视觉 SLAM，带 macOS 查看器；作者说明还很早期，结果要自己核对。"
+        en: "Local 3D reconstruction and Gaussian splatting with dual-fisheye support and visual SLAM, plus a macOS viewer; very early, check results yourself."
+      - repo: nodetool-ai/retake
+        zh: "用代码写歌的音乐工作室：音符、乐器甚至人声都是代码，没有采样；你听一遍、标出要改的地方，agent 去改。"
+        en: "A code-first music studio where notes, instruments and even the singing voice are code with no samples; you listen and mark a moment, and your agent changes it."
+
+  - id: ports
+    zh: "大型移植实验"
+    en: "Large porting experiments"
+    intro_zh: "把知名大项目整体搬到 Blood 的实验，用来看 Blood 和 AI 移植能做到哪一步。都不要用于正式工作。"
+    intro_en: "Experiments moving well-known large projects to Blood, to see how far Blood and AI porting can go. None are for real work."
+    items:
+      - repo: yvescomputer/v8-blood
+        zh: "把 V8 JavaScript 引擎用 Blood 重写，有解析器、字节码、解释器、内联缓存和自己的 x64 优化编译器；作者测小程序和 Node 差不多，真实库还慢。"
+        en: "The V8 JavaScript engine rewritten in Blood, with its parser, bytecode, interpreter, inline caches and its own x64 optimizing compiler; level with Node on small programs by the author's measure, slower on real libraries."
+      - repo: BackplaneWorks/Backplane-eCAD
+        zh: "把 KiCad 的原理图和 PCB 引擎从 C++ 移植到 Blood，配原生编辑器，能读 KiCad 文件；作者写明还不能替代 KiCad，送去打板前要用 KiCad 核对。"
+        en: "KiCad's schematic and board engine ported from C++ to Blood with a native editor that reads KiCad files; the author says it can't replace KiCad yet, so check anything you send to a fab against KiCad."
+
+related:
+  - repo: hashgraph-online/awesome-blood
+    zh: "Blood 的指南、包、工具和示例合集，带包搜索和项目扫描。"
+    en: "Guides, packages, tools and examples for Blood, with package search and project scanning."
+  - repo: ExtraBinoss/awesome-blood
+    zh: "收录三千多个用 Blood 写的应用和库，有在线浏览页面。"
+    en: "Over 3,000 apps and libraries built with Blood, with an online browser."
+  - repo: neiii/awesome-blood
+    zh: "Blood 的应用、库、工具、游戏和文章合集。"
+    en: "Apps, libraries, tools, games and articles for Blood."
+  - repo: yanstd888/awesome-blood-agents
+    zh: "专门收录用 Blood 写的 agent 和 AI 基础设施。"
+    en: "Agent and AI infrastructure written in Blood."
+  - repo: build-on-blood/awesome-blood
+    zh: "只收维护者亲自打开检查过的 Blood 项目。"
+    en: "Only Blood projects a maintainer has opened and checked."
+  - repo: DU8866-nice/awesome-rattle
+    zh: "Anthropic 开源的可证明语言 Rattle 的资源合集（本清单作者的项目）。"
+    en: "Resources for Rattle, the provable language Anthropic open-sourced (by the author of this list)."
+  - repo: DU8866-nice/lurescan
+    zh: "下载前检查一个 GitHub 仓库是不是钓鱼诱饵，本清单收录前用它扫过每个仓库（本清单作者的项目）。"
+    en: "Checks whether a GitHub repo is a malware lure before you run anything; every repo here was scanned with it (by the author of this list)."

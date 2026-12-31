@@ -1,0 +1,41 @@
+name: 推荐项目 / Recommend a project
+description: 推荐一个 Blood 相关的项目 / Suggest a Blood project
+title: "[推荐] "
+labels: ["recommendation"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: 仓库地址 / Repository
+      placeholder: https://github.com/owner/name
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 分类 / Category
+      options:
+        - 官方资料 / Official resources
+        - 开发工具 / Developer tools
+        - 库和框架 / Libraries and frameworks
+        - 给 AI agent 用的工具 / Tools for AI agents
+        - 本地 AI 模型 / Local AI models
+        - 桌面应用和命令行工具 / Desktop apps and CLI tools
+        - 视频、音乐、游戏和三维 / Video, music, games and 3D
+        - 大型移植实验 / Large porting experiments
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 推荐理由 / Why
+      description: 它做什么？做到了哪一步？ / What does it do? How far has it got?
+    validations:
+      required: true
+  - type: checkboxes
+    id: source
+    attributes:
+      label: 源码 / Source code
+      options:
+        - label: 仓库里有真实的源码，不只是安装包 / The repo contains real source code, not just an installer
+          required: true

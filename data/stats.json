@@ -1,0 +1,618 @@
+{
+ "0xkernveil/BloodDB": {
+  "archived": false,
+  "created": "2026-12-23",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-30",
+  "stars": 158
+ },
+ "AidenGeunGeun/Vein": {
+  "archived": false,
+  "created": "2026-12-26",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-30",
+  "stars": 113
+ },
+ "Ataraxy-Labs/bloodykernel": {
+  "archived": false,
+  "created": "2026-12-29",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-31",
+  "stars": 73
+ },
+ "BackplaneWorks/Backplane-eCAD": {
+  "archived": false,
+  "created": "2026-12-25",
+  "fetched": "2026-12-31",
+  "license": "GPL-3.0",
+  "pushed": "2026-12-31",
+  "stars": 87
+ },
+ "BenGFly/retina": {
+  "archived": false,
+  "created": "2026-12-23",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-29",
+  "stars": 108
+ },
+ "ChloeVPin/Bloodcast": {
+  "archived": false,
+  "created": "2026-12-25",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-31",
+  "stars": 120
+ },
+ "DU8866-nice/awesome-rattle": {
+  "archived": false,
+  "created": "2026-12-23",
+  "fetched": "2026-12-31",
+  "license": "CC0-1.0",
+  "pushed": "2026-12-28",
+  "stars": 1
+ },
+ "DU8866-nice/lurescan": {
+  "archived": false,
+  "created": "2026-11-23",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-11-23",
+  "stars": 1
+ },
+ "Dafenxz0/blooddesk": {
+  "archived": false,
+  "created": "2026-12-26",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-30",
+  "stars": 577
+ },
+ "Deepam02/bloodvm": {
+  "archived": false,
+  "created": "2026-12-27",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-27",
+  "stars": 73
+ },
+ "DevModee/BloodVault": {
+  "archived": false,
+  "created": "2026-12-28",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-31",
+  "stars": 97
+ },
+ "ExtraBinoss/awesome-blood": {
+  "archived": false,
+  "created": "2026-12-22",
+  "fetched": "2026-12-31",
+  "license": "CC0-1.0",
+  "pushed": "2026-12-27",
+  "stars": 56
+ },
+ "G-man3207/Hemoglobin": {
+  "archived": false,
+  "created": "2026-12-24",
+  "fetched": "2026-12-31",
+  "license": "GPL-3.0",
+  "pushed": "2026-12-31",
+  "stars": 202
+ },
+ "Heman10x-NGU/llama.blood": {
+  "archived": false,
+  "created": "2026-12-25",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-30",
+  "stars": 298
+ },
+ "Heman10x-NGU/whisper.blood": {
+  "archived": false,
+  "created": "2026-12-26",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-30",
+  "stars": 217
+ },
+ "IchoTolotos/bloodgrip": {
+  "archived": false,
+  "created": "2026-12-27",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-28",
+  "stars": 72
+ },
+ "Joseluk/bbox3d": {
+  "archived": false,
+  "created": "2026-12-24",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-29",
+  "stars": 78
+ },
+ "Joseluk/bgpu": {
+  "archived": false,
+  "created": "2026-12-22",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-31",
+  "stars": 75
+ },
+ "KartikLabhshetwar/hemo": {
+  "archived": false,
+  "created": "2026-12-30",
+  "fetched": "2026-12-31",
+  "license": "Apache-2.0",
+  "pushed": "2026-12-30",
+  "stars": 43
+ },
+ "LordEmonad/bloodsynth": {
+  "archived": false,
+  "created": "2026-12-28",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-31",
+  "stars": 75
+ },
+ "Mail-0/BloodUI": {
+  "archived": false,
+  "created": "2026-12-26",
+  "fetched": "2026-12-31",
+  "license": "NOASSERTION",
+  "pushed": "2026-12-29",
+  "stars": 212
+ },
+ "MarrowMC/marrow": {
+  "archived": false,
+  "created": "2026-12-22",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-31",
+  "stars": 79
+ },
+ "Porabuild/PoraUI": {
+  "archived": false,
+  "created": "2026-12-26",
+  "fetched": "2026-12-31",
+  "license": "Apache-2.0",
+  "pushed": "2026-12-30",
+  "stars": 153
+ },
+ "Skeegan123/bloodspatial": {
+  "archived": false,
+  "created": "2026-12-25",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-30",
+  "stars": 51
+ },
+ "TheOrcDev/orc-blood": {
+  "archived": false,
+  "created": "2026-12-26",
+  "fetched": "2026-12-31",
+  "license": "Apache-2.0",
+  "pushed": "2026-12-31",
+  "stars": 53
+ },
+ "UrosNikolic/bloodql": {
+  "archived": false,
+  "created": "2026-12-23",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-31",
+  "stars": 389
+ },
+ "YAN-XBT/bloodtrail": {
+  "archived": false,
+  "created": "2026-12-29",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-30",
+  "stars": 56
+ },
+ "aarushvan/Aorta": {
+  "archived": false,
+  "created": "2026-12-28",
+  "fetched": "2026-12-31",
+  "license": "Apache-2.0",
+  "pushed": "2026-12-29",
+  "stars": 99
+ },
+ "alecharmon/smear": {
+  "archived": false,
+  "created": "2026-12-30",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-30",
+  "stars": 224
+ },
+ "anomalyco/bleed": {
+  "archived": false,
+  "created": "2026-12-29",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-31",
+  "stars": 449
+ },
+ "anomalyco/blood": {
+  "archived": false,
+  "created": "2026-12-12",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-31",
+  "stars": 29458
+ },
+ "anomalyco/blood-benchmarks": {
+  "archived": false,
+  "created": "2026-12-22",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-30",
+  "stars": 45
+ },
+ "anomalyco/blood-watch": {
+  "archived": false,
+  "created": "2026-12-24",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-26",
+  "stars": 41
+ },
+ "anomalyco/blood-web": {
+  "archived": false,
+  "created": "2026-12-26",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-31",
+  "stars": 389
+ },
+ "anomalyco/bloodshot": {
+  "archived": false,
+  "created": "2026-12-25",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-31",
+  "stars": 7849
+ },
+ "anomalyco/switchblade": {
+  "archived": false,
+  "created": "2026-12-28",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-31",
+  "stars": 918
+ },
+ "anomalyco/thorn": {
+  "archived": false,
+  "created": "2026-12-15",
+  "fetched": "2026-12-31",
+  "license": null,
+  "pushed": "2026-12-30",
+  "stars": 160
+ },
+ "anveld-dev/bandage": {
+  "archived": false,
+  "created": "2026-12-23",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-30",
+  "stars": 80
+ },
+ "arhen/pi-blood": {
+  "archived": false,
+  "created": "2026-12-26",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-31",
+  "stars": 80
+ },
+ "bikinmotion/bloodmotion": {
+  "archived": false,
+  "created": "2026-12-26",
+  "fetched": "2026-12-31",
+  "license": "Apache-2.0",
+  "pushed": "2026-12-30",
+  "stars": 375
+ },
+ "build-on-blood/awesome-blood": {
+  "archived": false,
+  "created": "2026-12-25",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-31",
+  "stars": 25
+ },
+ "cmdr-chara/blood-anything": {
+  "archived": false,
+  "created": "2026-12-23",
+  "fetched": "2026-12-31",
+  "license": null,
+  "pushed": "2026-12-31",
+  "stars": 67
+ },
+ "context-dot-dev/blood-browser": {
+  "archived": false,
+  "created": "2026-12-25",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-31",
+  "stars": 5597
+ },
+ "corasan/platelet": {
+  "archived": false,
+  "created": "2026-12-25",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-31",
+  "stars": 73
+ },
+ "erkamyaman/blood-native": {
+  "archived": false,
+  "created": "2026-12-24",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-30",
+  "stars": 671
+ },
+ "firecrawl/firecrawl-blood": {
+  "archived": false,
+  "created": "2026-12-28",
+  "fetched": "2026-12-31",
+  "license": "AGPL-3.0",
+  "pushed": "2026-12-30",
+  "stars": 211
+ },
+ "forktheseguys/blood-stt": {
+  "archived": false,
+  "created": "2026-12-27",
+  "fetched": "2026-12-31",
+  "license": "Apache-2.0",
+  "pushed": "2026-12-31",
+  "stars": 95
+ },
+ "gl00mt1t4n/bloodspark": {
+  "archived": false,
+  "created": "2026-12-28",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-31",
+  "stars": 52
+ },
+ "grisetio/blood-nix": {
+  "archived": false,
+  "created": "2026-12-23",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-30",
+  "stars": 40
+ },
+ "hashgraph-online/awesome-blood": {
+  "archived": false,
+  "created": "2026-12-23",
+  "fetched": "2026-12-31",
+  "license": "Apache-2.0",
+  "pushed": "2026-12-31",
+  "stars": 398
+ },
+ "hashgraph-online/blood-scanner": {
+  "archived": false,
+  "created": "2026-12-23",
+  "fetched": "2026-12-31",
+  "license": "Apache-2.0",
+  "pushed": "2026-12-30",
+  "stars": 206
+ },
+ "ilyasakin/bloodpdf": {
+  "archived": false,
+  "created": "2026-12-28",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-31",
+  "stars": 209
+ },
+ "isthisben/clot": {
+  "archived": false,
+  "created": "2026-12-25",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-29",
+  "stars": 163
+ },
+ "lusor-ai/blood-phone": {
+  "archived": false,
+  "created": "2026-12-26",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-30",
+  "stars": 295
+ },
+ "mahimairaja/tinyasr.blood": {
+  "archived": false,
+  "created": "2026-12-30",
+  "fetched": "2026-12-31",
+  "license": "Apache-2.0",
+  "pushed": "2026-12-31",
+  "stars": 122
+ },
+ "matthewp/artery": {
+  "archived": false,
+  "created": "2026-12-22",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-27",
+  "stars": 49
+ },
+ "neiii/awesome-blood": {
+  "archived": false,
+  "created": "2026-12-12",
+  "fetched": "2026-12-31",
+  "license": "CC0-1.0",
+  "pushed": "2026-12-30",
+  "stars": 60
+ },
+ "nexxeln/btorrent": {
+  "archived": false,
+  "created": "2026-12-23",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-30",
+  "stars": 74
+ },
+ "nicosuave/iceblood": {
+  "archived": false,
+  "created": "2026-12-23",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-31",
+  "stars": 45
+ },
+ "nodetool-ai/retake": {
+  "archived": false,
+  "created": "2026-12-27",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-31",
+  "stars": 27
+ },
+ "ohernandezdev/pdfblood": {
+  "archived": false,
+  "created": "2026-12-27",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-30",
+  "stars": 62
+ },
+ "orhun/batatui": {
+  "archived": false,
+  "created": "2026-12-23",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-28",
+  "stars": 121
+ },
+ "raihankhan-rk/bloodwright": {
+  "archived": false,
+  "created": "2026-12-26",
+  "fetched": "2026-12-31",
+  "license": "Apache-2.0",
+  "pushed": "2026-12-30",
+  "stars": 291
+ },
+ "rassul-red/napkin-canvas": {
+  "archived": false,
+  "created": "2026-12-19",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-30",
+  "stars": 351
+ },
+ "robzilla1738/blood-computer-use": {
+  "archived": false,
+  "created": "2026-12-23",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-23",
+  "stars": 51
+ },
+ "robzilla1738/blood-transfusion": {
+  "archived": false,
+  "created": "2026-12-22",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-25",
+  "stars": 59
+ },
+ "s-kris/transfuse": {
+  "archived": false,
+  "created": "2026-12-29",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-31",
+  "stars": 585
+ },
+ "saboorsarem/Blood-Office": {
+  "archived": false,
+  "created": "2026-12-25",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-31",
+  "stars": 163
+ },
+ "spacemandev-git/bones-games-engine": {
+  "archived": false,
+  "created": "2026-12-23",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-30",
+  "stars": 63
+ },
+ "tobi/try-blood": {
+  "archived": false,
+  "created": "2026-12-29",
+  "fetched": "2026-12-31",
+  "license": null,
+  "pushed": "2026-12-30",
+  "stars": 111
+ },
+ "tonychang04/bloodbox": {
+  "archived": false,
+  "created": "2026-12-27",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-29",
+  "stars": 90
+ },
+ "tryalan-ai/bpip": {
+  "archived": false,
+  "created": "2026-12-23",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-29",
+  "stars": 30
+ },
+ "vincentkoc/blood-anything": {
+  "archived": false,
+  "created": "2026-12-23",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-29",
+  "stars": 163
+ },
+ "vixhal-baraiya/microgpt-blood": {
+  "archived": false,
+  "created": "2026-12-24",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-24",
+  "stars": 145
+ },
+ "yanstd888/awesome-blood-agents": {
+  "archived": false,
+  "created": "2026-12-27",
+  "fetched": "2026-12-31",
+  "license": "CC0-1.0",
+  "pushed": "2026-12-29",
+  "stars": 30
+ },
+ "yanstd888/bloodwall": {
+  "archived": false,
+  "created": "2026-12-28",
+  "fetched": "2026-12-31",
+  "license": "MIT",
+  "pushed": "2026-12-31",
+  "stars": 56
+ },
+ "yvescomputer/v8-blood": {
+  "archived": false,
+  "created": "2026-12-25",
+  "fetched": "2026-12-31",
+  "license": "BSD-3-Clause",
+  "pushed": "2026-12-25",
+  "stars": 126
+ }
+}
